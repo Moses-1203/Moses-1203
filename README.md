@@ -1,7 +1,7 @@
 # Hi, I'm Adeniran Moses 👋
 ### Electrical & Electronics Engineering Student | Control Systems & Network Engineering
 
-I build deterministic, fault-tolerant engineering systems—bridging embedded **C++** control logic, **Python** telemetry/simulation, and lightweight **SCADA/NOC web dashboards**. Currently preparing a portfolio of production-grade projects ahead of my **February 2027 engineering internship**.
+I build deterministic, fault-tolerant engineering systems, bridging embedded **C++** control logic, **Python** telemetry/simulation, and lightweight **SCADA/NOC web dashboards**. Currently preparing a portfolio of production-grade projects ahead of my **February 2027 engineering internship**.
 
 ---
 
